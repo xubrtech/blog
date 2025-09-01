@@ -22,6 +22,15 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "src/sanity/lib/fetch.js",
+    "src/sanity/schemaTypes/blog/blog-post.js",
+    "src/sanity/schemaTypes/blog/blog-category.js",
+    "src/sanity/lib/queries.js"
+  ],
   "exclude": ["node_modules"]
 }
